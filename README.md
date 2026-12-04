@@ -18,13 +18,13 @@ Example: "Write a polite reply (Task) to a customer asking about delivery time f
 
 I publish complete, step-by-step guides on my blog, VexoraByte:
 
-- [25 Best AI Prompts for Students](https://techai04.wordpress.com/2026/12/01/25-best-ai-prompts-for-students/)
-- [10 Best Free AI Tools in 2026](https://techai04.wordpress.com/2026/12/02/10-best-free-ai-tools-in-2026/)
-- [How to Write Better AI Prompts](https://techai04.wordpress.com/2026/11/27/how-to-write-better-ai-prompts/)
-- [Why Is My Android Phone So Slow? 12 Safe Ways to Make It Faster](https://techai04.wordpress.com/2026/12/03/why-is-my-android-phone-so-slow/)
+- [25 Best AI Prompts for Students](https://vexorabytetech.wordpress.com/2026/12/01/25-best-ai-prompts-for-students/)
+- [10 Best Free AI Tools in 2026](https://vexorabytetech.wordpress.com/2026/12/02/10-best-free-ai-tools-in-2026/)
+- [How to Write Better AI Prompts](https://vexorabytetech.wordpress.com/2026/11/27/how-to-write-better-ai-prompts/)
+- [Why Is My Android Phone So Slow? 12 Safe Ways to Make It Faster](https://vexorabytetech.wordpress.com/2026/12/03/why-is-my-android-phone-so-slow/)
 
 ## About
 
-Maintained by Nadir Pitafi — SEO & Guest Posting Specialist at [VexoraByte](https://techai04.wordpress.com/), a blog about AI tools, phone tips, and practical technology guides.
+Maintained by Nadir Pitafi — SEO & Guest Posting Specialist at [VexoraByte](https://vexorabytetech.wordpress.com/), a blog about AI tools, phone tips, and practical technology guides.
 
 Suggestions and corrections are welcome via issues.
